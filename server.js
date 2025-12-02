@@ -15,7 +15,8 @@ app.use(express.json());
 // Config
 const PORT = process.env.PORT || 4000;
 const MONGODB_URI =
-  process.env.MONGODB_URI || "mongodb://localhost:27017/factory_bridge";
+  process.env.MONGODB_URI ||
+  "mongodb+srv://bekicomdev_db_user:x8gE4wR9qMlzpaVI@cluster0.rw1latw.mongodb.net/";
 
 // MongoDB ulanish
 mongoose
